@@ -1,0 +1,10 @@
+{
+  "districts": [
+    {
+      "name": "Okara",
+      "tehsils": [
+        { "name": "Okara", "file": "Rural_Okara/okara.json" }
+      ]
+    }
+  ]
+}
